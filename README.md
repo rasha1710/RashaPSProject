@@ -1,8 +1,9 @@
 # My Product: Product Management Final Project by Rajni Sharma
 
-> My final project for Product School's **Product Management** certification. One product concept, **StreamLine Spotlight** or **RouteLogic Velocity** (or my own initiative), taken from a raw problem to a launch-ready concept across six in-class labs, no homework required.
-
-This is a **template repo**. Click **Use this template → Create a new repository**, name it something like `pm-final-project`, and fill in one folder per module as you go. This is an **individual project**: your work is yours alone.
+> My final project for Product School's **Product Management** certification. 
+I've chosen the RouteLogic Velocity scenario to explore how complex enterprise products can deliver simple, intuitive experiences for end users without compromising their underlying capabilities.
+The focus is on simplifying the everyday user experience by making complexity accessible when needed, rather than removing functionality that continues to serve important business needs.
+This closely aligns with my current work in Order Management at IKEA, where we're building a new enterprise-level Order Management solution. It gives me an opportunity to apply product management principles to a familiar domain while exploring how to balance enterprise complexity, operational efficiency and end-user needs.
 
 ---
 
