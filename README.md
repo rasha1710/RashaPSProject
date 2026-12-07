@@ -1,4 +1,4 @@
-# My Product: Product Management Final Project by Rajni Sharma
+# RouteLogic: Final Project by Rajni Sharma
 
 > My final project for Product School's **Product Management** certification. 
 I've chosen the RouteLogic Velocity scenario to explore how complex enterprise products can deliver simple, intuitive experiences for end users without compromising their underlying capabilities.
